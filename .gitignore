@@ -1,0 +1,78 @@
+# -------------------------
+# Python
+# -------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+wheels/
+
+# PyInstaller
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+.cache/
+pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Type checker caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# SQLite DB or other local data
+*.sqlite3
+*.db
+
+# Local configs
+*.env
+*.ini
+*.cfg
+*.local
+.env.*
+
+# -------------------------
+# VS Code
+# -------------------------
+
+# VS Code settings folder
+.vscode/
+
+# But allow specific project settings if needed:
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
+
+# VS Code extensions state
+.vscode-test/
+
+# MacOS Finder metadata
+.DS_Store
+
+# Windows thumbnails
+Thumbs.db
